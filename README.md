@@ -22,6 +22,13 @@ A FastAPI service with a GitHub Actions pipeline that tests the code, audits dep
 
 [Explore the project](https://github.com/100jaddehghan/secure-delivery-lab#readme) · [See a successful run](https://github.com/100jaddehghan/secure-delivery-lab/actions/runs/45274858635) · [See a failed test demo](https://github.com/100jaddehghan/secure-delivery-lab/pull/1)
 
+### [Rastno](https://github.com/100jaddehghan/Rastno)
+
+A Chrome and Edge extension for reading and writing Persian. Set text direction per site, clean up Persian text, and insert a half-space with a shortcut.
+
+[Install from source](https://github.com/100jaddehghan/Rastno#readme) · [Test it in your browser editor and share feedback](https://github.com/100jaddehghan/Rastno/issues/1)
+
+
 ### [Taraaz](https://github.com/100jaddehghan/Taraaz)
 
 A bilingual Windows desktop app for tracking freelance projects, billable hours, and payments. Built with Python, PyQt6, and SQLite.
